@@ -1,5 +1,5 @@
 /* Keep the existing layout and apply a green/blue palette based on #08a045. */
-@import url("https://raw.githubusercontent.com/reddeadplsss/reddeadplsss.github.io/44098b936bd1b6d3be4663d60d0989631a3dbd01/style.css");
+@import url("https://cdn.jsdelivr.net/gh/reddeadplsss/reddeadplsss.github.io@44098b936bd1b6d3be4663d60d0989631a3dbd01/style.css");
 
 :root {
   --green: #08a045;
